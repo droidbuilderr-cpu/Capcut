@@ -1,3 +1,4 @@
+# Python pipeline artifacts (kept from prior commit)
 __pycache__/
 *.pyc
 *.pyo
@@ -7,14 +8,22 @@ venv/
 # Run artifacts
 vs_run/
 outputs/
-*.mp4
-*.mp3
-*.jpg
-*.png
-!viral_shorts/**/*.py
-!**/_assets/**
 
-# Editors
+# Node / Next.js
+node_modules/
+.next/
+.vercel/
+.turbo/
+out/
+*.tsbuildinfo
+next-env.d.ts.bak
+
+# Editor
 .vscode/
 .idea/
 .DS_Store
+
+# Env
+.env
+.env.local
+.env.*.local
