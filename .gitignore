@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Run artifacts
+vs_run/
+outputs/
+*.mp4
+*.mp3
+*.jpg
+*.png
+!viral_shorts/**/*.py
+!**/_assets/**
+
+# Editors
+.vscode/
+.idea/
+.DS_Store

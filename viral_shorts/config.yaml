@@ -1,0 +1,29 @@
+# Defaults for Viral Shorts Evolve.
+# Anything here can be overridden by CLI flags or env vars.
+
+channel:
+  handle: "@HumanFactsDaily"
+  niche:  "human body & mind facts"
+
+pipeline:
+  algorithm: ucb1        # ucb1 | greedy | random
+  sample_n: 3            # number of prior trials shown to the Researcher
+  steps: 5               # default rounds when none given on CLI
+  min_score: 70.0        # advisory only — loop never aborts a round
+
+llm:
+  # If unset, the system uses an offline template Researcher (still free, still ships Shorts).
+  # To enable LLM mode (recommended): export VS_LLM_API_KEY=<your-free-key>
+  # Tested base_urls (all have free tiers as of 2026):
+  #   Groq:        https://api.groq.com/openai/v1   model: llama-3.3-70b-versatile
+  #   OpenRouter:  https://openrouter.ai/api/v1     model: meta-llama/llama-3.3-70b-instruct:free
+  #   Gemini:      https://generativelanguage.googleapis.com/v1beta/openai
+  base_url: ""           # falls back to env VS_LLM_BASE_URL, then Groq
+  model: ""              # falls back to env VS_LLM_MODEL, then llama-3.3-70b-versatile
+  temperature: 0.95
+  max_tokens: 600
+
+render:
+  width: 1080
+  height: 1920
+  fps: 24
